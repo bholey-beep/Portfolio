@@ -1,0 +1,317 @@
+{
+  "title": {
+    "locales": {
+      "en": {
+        "title_short": "Life recently",
+        "title_short_nav": "Updates",
+        "title_long_prefix": "Take a look at my",
+        "title_long": "Recent {{Updates}}"
+      }
+    }
+  },
+  "articles": [
+    {
+      "id": 1,
+      "component": "ArticleFacts",
+      "locales": {},
+      "settings": {
+        "order_items_by": "id",
+        "order_items_sort": "asc"
+      },
+      "items": [
+        {
+          "id": 1,
+          "img": null,
+          "faIcon": "fa-solid fa-graduation-cap",
+          "faIconColors": {
+            "bg": "",
+            "fill": ""
+          },
+          "locales": {
+            "en": {
+              "title": "2024–2028",
+              "text": "B.Tech CSE at NIT Hamirpur"
+            }
+          }
+        },
+        {
+          "id": 2,
+          "img": null,
+          "faIcon": "fa-solid fa-code",
+          "faIconColors": {
+            "bg": "",
+            "fill": ""
+          },
+          "locales": {
+            "en": {
+              "title": "300+",
+              "text": "DSA Problems Solved"
+            }
+          }
+        },
+        {
+          "id": 3,
+          "img": null,
+          "faIcon": "fa-solid fa-users",
+          "faIconColors": {
+            "bg": "",
+            "fill": ""
+          },
+          "locales": {
+            "en": {
+              "title": "500+",
+              "text": "Participants in Technical Events"
+            }
+          }
+        },
+        {
+          "id": 4,
+          "img": null,
+          "faIcon": "fa-solid fa-laptop-code",
+          "faIconColors": {
+            "bg": "",
+            "fill": ""
+          },
+          "locales": {
+            "en": {
+              "title": "6",
+              "text": "Projects in My Portfolio"
+            }
+          }
+        },
+        {
+          "id": 5,
+          "img": null,
+          "faIcon": "fa-solid fa-server",
+          "faIconColors": {
+            "bg": "",
+            "fill": ""
+          },
+          "locales": {
+            "en": {
+              "title": "Full Stack",
+              "text": "Software Development Focus"
+            }
+          }
+        },
+        {
+          "id": 6,
+          "img": null,
+          "faIcon": "fa-solid fa-cloud",
+          "faIconColors": {
+            "bg": "",
+            "fill": ""
+          },
+          "locales": {
+            "en": {
+              "title": "DevOps",
+              "text": "Cloud and Infrastructure"
+            }
+          }
+        },
+        {
+          "id": 7,
+          "img": null,
+          "faIcon": "fa-solid fa-brain",
+          "faIconColors": {
+            "bg": "",
+            "fill": ""
+          },
+          "locales": {
+            "en": {
+              "title": "AI / ML",
+              "text": "Exploring Intelligent Systems"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "component": "ArticleThread",
+      "locales": {
+        "en": {
+          "title": "Quick {{Facts}}"
+        }
+      },
+      "settings": {
+        "max_rows_collapse_threshold": 3,
+        "order_items_by": "dateStart",
+        "order_items_sort": "desc"
+      },
+      "items": [
+        {
+          "id": 1,
+          "date": {
+            "year": 2024,
+            "month": 8
+          },
+          "preview": {
+            "links": [
+              {
+                "href": "https://nith.ac.in",
+                "tooltipString": "open_website",
+                "faIcon": "fa-solid fa-globe"
+              }
+            ],
+            "screenshots": [],
+            "screenshotsAspectRatio": "",
+            "youtubeVideo": ""
+          },
+          "locales": {
+            "en": {
+              "title": "Started my {{B.Tech Journey!}}",
+              "province": "Himachal Pradesh",
+              "country": "India",
+              "institution": "National Institute of Technology Hamirpur",
+              "text": "Started my Bachelor of Technology in Computer Science and Engineering at NIT Hamirpur. This marked the beginning of my journey into computer science, programming, algorithms, software engineering, and technology."
+            }
+          }
+        },
+        {
+          "id": 2,
+          "date": {
+            "year": 2025,
+            "month": 1
+          },
+          "preview": {
+            "links": [
+              {
+                "href": "https://nith.ac.in",
+                "tooltipString": "open_website",
+                "faIcon": "fa-solid fa-globe"
+              },
+              {
+                "href": "https://github.com/bholey-beep/nithp-main-admin-client",
+                "tooltipString": "see_on_github",
+                "faIcon": "fa-brands fa-github"
+              }
+            ],
+            "screenshots": [],
+            "screenshotsAspectRatio": "",
+            "youtubeVideo": ""
+          },
+          "locales": {
+            "en": {
+              "title": "Joined the {{NITH Development Team!}}",
+              "province": "Himachal Pradesh",
+              "country": "India",
+              "institution": "National Institute of Technology Hamirpur",
+              "text": "Started contributing to the NIT Hamirpur Development Team as a Software Developer. Worked on institutional web platforms, backend APIs, database architecture, and full-stack development using the PERN stack."
+            }
+          }
+        },
+        {
+          "id": 3,
+          "date": {
+            "year": 2025,
+            "month": 3
+          },
+          "preview": {
+            "links": [
+              {
+                "href": "https://himadri.nith.org.in",
+                "tooltipString": "open_website",
+                "faIcon": "fa-solid fa-globe"
+              },
+              {
+                "href": "https://github.com/bholey-beep/HimadriAllinOnePlatform",
+                "tooltipString": "see_on_github",
+                "faIcon": "fa-brands fa-github"
+              }
+            ],
+            "screenshots": [],
+            "screenshotsAspectRatio": "",
+            "youtubeVideo": ""
+          },
+          "locales": {
+            "en": {
+              "title": "Built a {{Hostel Management Platform!}}",
+              "province": "Himachal Pradesh",
+              "country": "India",
+              "institution": "National Institute of Technology Hamirpur",
+              "text": "Worked on Himadri All-in-One Platform, a hostel management system designed to serve more than 500 residents. Developed features for hostel services, notices, complaints, and outpass workflows using the MERN stack."
+            }
+          }
+        },
+        {
+          "id": 4,
+          "date": {
+            "year": 2026,
+            "month": 12
+          },
+          "preview": {
+            "links": [
+              {
+                "href": "https://github.com/bholey-beep/Blanket-Run",
+                "tooltipString": "see_on_github",
+                "faIcon": "fa-brands fa-github"
+              },
+              {
+                "href": "https://blanket-run-q2vty4.amplify.app/",
+                "tooltipString": "open_website",
+                "faIcon": "fa-solid fa-globe"
+              }
+            ],
+            "screenshots": [],
+            "screenshotsAspectRatio": "",
+            "youtubeVideo": ""
+          },
+          "locales": {
+            "en": {
+              "title": "Developing {{Blanket Run!}}",
+              "province": "India",
+              "country": "India",
+              "institution": "Winter Hacks",
+              "text": "Built Blanket Run, a universal donation platform connecting donors, recipients, NGOs, and volunteers. Explored serverless application development using AWS Lambda, DynamoDB, and AWS Amplify, with a focus on making donation coordination easier."
+            }
+          }
+        },
+        {
+          "id": 6,
+          "date": {
+            "year": 2026,
+            "month": 3
+          },
+          "preview": {
+            "links": [],
+            "screenshots": [],
+            "screenshotsAspectRatio": "",
+            "youtubeVideo": ""
+          },
+          "locales": {
+            "en": {
+              "title": "Building with {{AI and LLMs!}}",
+              "province": "India",
+              "country": "India",
+              "institution": "Message Summarizer",
+              "text": "Worked on an AI-powered notification assistant using Flutter, C++, and Gemma. Integrated text-to-speech capabilities with ElevenLabs and explored analytics with Snowflake to make message consumption more convenient."
+            }
+          }
+        },
+        {
+          "id": 7,
+          "date": {
+            "year": 2026,
+            "month": 12
+          },
+          "preview": {
+            "links": [],
+            "screenshots": [],
+            "screenshotsAspectRatio": "",
+            "youtubeVideo": ""
+          },
+          "locales": {
+            "en": {
+              "title": "Exploring {{Blockchain for Public Transparency!}}",
+              "province": "India",
+              "country": "India",
+              "institution": "TaxChain",
+              "text": "Started developing TaxChain, a blockchain-based income tax transparency project exploring how citizens could track tax collection and understand how public funds are allocated and spent."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

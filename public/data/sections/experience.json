@@ -1,0 +1,111 @@
+{
+  "title": {
+    "locales": {
+      "en": {
+        "title_short": "Experience",
+        "title_short_nav": "Experience",
+        "title_long_prefix": "Summary of my",
+        "title_long": "{{Work}} Experience"
+      }
+    }
+  },
+  "articles": [
+    {
+      "id": 1,
+      "component": "ArticleTimeline",
+      "locales": {},
+      "settings": {
+        "order_items_by": "dateStart",
+        "order_items_sort": "desc"
+      },
+      "items": [
+        {
+          "id": 1,
+          "img": "https://www.kindpng.com/picc/m/284-2840991_national-institute-of-technology-hamirpur-nit-hamirpur-logo.png",
+          "faIcon": "",
+          "faIconColors": {
+            "bg": "",
+            "fill": ""
+          },
+          "dateStart": {
+            "year": 2025,
+            "month": 1
+          },
+          "dateEnd": {
+            "now": true
+          },
+          "locales": {
+            "en": {
+              "title": "{{Software Developer}}",
+              "province": "Himachal Pradesh",
+              "country": "India",
+              "institution": "NIT Hamirpur Development Team",
+              "text": "Working as a Software Developer with the NIT Hamirpur Development Team, designing and developing scalable web platforms using MERN and PERN stacks. Applying software architecture principles, backend engineering, REST API design, database architecture, and Docker-based deployment practices.",
+              "list": [
+                "Designed and developed scalable web platforms using MERN and PERN",
+                "Applied High-Level Design (HLD) and Low-Level Design (LLD)",
+                "Designed and implemented RESTful APIs",
+                "Worked on database architecture and design",
+                "Applied Docker-based deployment practices",
+                "Contributed to end-to-end institutional web development, deployment, and maintenance"
+              ],
+              "tags": [
+                "MERN",
+                "PERN",
+                "Node.js",
+                "Express.js",
+                "React.js",
+                "PostgreSQL",
+                "MongoDB",
+                "REST APIs",
+                "Docker",
+                "HLD",
+                "LLD"
+              ]
+            }
+          }
+        },
+        {
+          "id": 2,
+          "img": "https://www.kindpng.com/picc/m/284-2840991_national-institute-of-technology-hamirpur-nit-hamirpur-logo.png",
+          "faIcon": "",
+          "faIconColors": {
+            "bg": "",
+            "fill": ""
+          },
+          "dateStart": {
+            "year": 2024,
+            "month": 8
+          },
+          "dateEnd": {
+            "now": true
+          },
+          "locales": {
+            "en": {
+              "title": "{{Secretary}} — CSE Club",
+              "province": "Himachal Pradesh",
+              "country": "India",
+              "institution": "National Institute of Technology Hamirpur",
+              "text": "Serving as Secretary of the Computer Science and Engineering Club at NIT Hamirpur, coordinating technical workshops, hackathons, and coding events. Managing teams and event logistics while promoting software engineering and competitive programming among students.",
+              "list": [
+                "Coordinated technical workshops and hackathons",
+                "Organized coding events and technical activities",
+                "Managed event teams and logistics",
+                "Promoted software engineering and competitive programming",
+                "Coordinated technical activities involving 500+ participants"
+              ],
+              "tags": [
+                "Leadership",
+                "Event Management",
+                "Technical Workshops",
+                "Hackathons",
+                "Competitive Programming",
+                "Team Coordination"
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

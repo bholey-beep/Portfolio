@@ -1,0 +1,214 @@
+{
+  "title": {
+    "locales": {
+      "en": {
+        "title_short": "Achievements",
+        "title_short_nav": "Achievements",
+        "title_long_prefix": "Here are my",
+        "title_long": "Career {{Achievements}}"
+      }
+    }
+  },
+  "articles": [
+    {
+      "id": 1,
+      "component": "ArticleCards",
+      "locales": {
+        "en": {
+          "title": "Certifications"
+        }
+      },
+      "settings": {
+        "order_items_by": "id",
+        "order_items_sort": "desc"
+      },
+      "items": [
+        {
+          "id": 1,
+          "img": "",
+          "faIcon": "fa-brands fa-python",
+          "faIconColors": {
+            "bg": "#3776AB",
+            "fill": "#FFFFFF"
+          },
+          "date": {
+            "year": null,
+            "month": null
+          },
+          "link": {
+            "href": "https://www.netacad.com/",
+            "tooltipString": "see_certification"
+          },
+          "locales": {
+            "en": {
+              "title": "{{Python}}",
+              "text": "Certification in Python from Cisco Networking Academy."
+            }
+          }
+        },
+        {
+          "id": 2,
+          "img": "",
+          "faIcon": "fa-solid fa-brain",
+          "faIconColors": {
+            "bg": "#6C63FF",
+            "fill": "#FFFFFF"
+          },
+          "date": {
+            "year": null,
+            "month": null
+          },
+          "link": {
+            "href": "https://www.netacad.com/",
+            "tooltipString": "see_certification"
+          },
+          "locales": {
+            "en": {
+              "title": "{{Machine Learning}}",
+              "text": "Certification in Machine Learning from Cisco Networking Academy."
+            }
+          }
+        },
+        {
+          "id": 3,
+          "img": "",
+          "faIcon": "fa-solid fa-chart-line",
+          "faIconColors": {
+            "bg": "#16A085",
+            "fill": "#FFFFFF"
+          },
+          "date": {
+            "year": null,
+            "month": null
+          },
+          "link": {
+            "href": "https://www.netacad.com/",
+            "tooltipString": "see_certification"
+          },
+          "locales": {
+            "en": {
+              "title": "{{Data Analytics}}",
+              "text": "Certification in Data Analytics from Cisco Networking Academy."
+            }
+          }
+        },
+        {
+          "id": 4,
+          "img": "",
+          "faIcon": "fa-solid fa-cloud",
+          "faIconColors": {
+            "bg": "#1F70C1",
+            "fill": "#FFFFFF"
+          },
+          "date": {
+            "year": null,
+            "month": null
+          },
+          "link": {
+            "href": "https://skillsbuild.org/",
+            "tooltipString": "see_certification"
+          },
+          "locales": {
+            "en": {
+              "title": "{{Cloud Computing}}",
+              "text": "Certification in Cloud Computing from IBM SkillsBuild."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "component": "ArticleThread",
+      "locales": {
+        "en": {
+          "title": "Achievements"
+        }
+      },
+      "settings": {
+        "max_rows_collapse_threshold": 4,
+        "order_items_by": "date",
+        "order_items_sort": "desc"
+      },
+      "items": [
+        {
+          "id": 1,
+          "date": {
+            "year": null,
+            "month": null
+          },
+          "preview": {
+            "links": [
+              {
+                "href": "https://nith.ac.in",
+                "tooltipString": "open_website",
+                "faIcon": "fa-solid fa-globe"
+              },
+              {
+                "href": "https://github.com/bholey-beep/nithp-main-admin-client",
+                "tooltipString": "see_on_github",
+                "faIcon": "fa-brands fa-github"
+              }
+            ],
+            "screenshots": [],
+            "screenshotsAspectRatio": "",
+            "youtubeVideo": ""
+          },
+          "locales": {
+            "en": {
+              "title": "{{Recognition}} – NIT Hamirpur Website Contributions",
+              "province": "Himachal Pradesh",
+              "country": "India",
+              "institution": "NIT Hamirpur",
+              "text": "Recognized by a government institute for contributions to the development of the official NIT Hamirpur website. This work involved building and maintaining institutional web functionality and contributing to the institute's digital presence."
+            }
+          }
+        },
+        {
+          "id": 2,
+          "date": {
+            "year": null,
+            "month": null
+          },
+          "preview": {
+            "links": [],
+            "screenshots": [],
+            "screenshotsAspectRatio": "",
+            "youtubeVideo": ""
+          },
+          "locales": {
+            "en": {
+              "title": "{{300+ DSA Problems}} Solved",
+              "province": "Himachal Pradesh",
+              "country": "India",
+              "institution": "Competitive Programming and Problem Solving",
+              "text": "Solved more than 300 Data Structures and Algorithms problems, strengthening problem-solving skills, algorithmic thinking, and programming fundamentals through consistent practice."
+            }
+          }
+        },
+        {
+          "id": 3,
+          "date": {
+            "year": null,
+            "month": null
+          },
+          "preview": {
+            "links": [],
+            "screenshots": [],
+            "screenshotsAspectRatio": "",
+            "youtubeVideo": ""
+          },
+          "locales": {
+            "en": {
+              "title": "{{500+ Participants}} – Technical Events and Hackathons",
+              "province": "Himachal Pradesh",
+              "country": "India",
+              "institution": "CSE Club, National Institute of Technology Hamirpur",
+              "text": "Coordinated technical workshops, hackathons, and coding events as Secretary of the CSE Club. Contributed to organizing technical activities and student collaboration, with events involving more than 500 participants."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

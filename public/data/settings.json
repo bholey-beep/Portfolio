@@ -1,0 +1,98 @@
+{
+  "developerSettings": {
+    "debugMode": false,
+    "fakeEmailRequests": false,
+    "stayOnThePreloaderScreen": false,
+    "version": "2.0.3"
+  },
+  "preloaderSettings": {
+    "enabled": true,
+    "title": "Bhola Prasad Sah",
+    "subtitle": "Software Developer • NIT Hamirpur",
+    "logoOffset": {
+      "right": 14,
+      "top": 2,
+      "bottom": 0
+    }
+  },
+  "templateSettings": {
+    "animatedCursorEnabled": true,
+    "backgroundStyle": "animated",
+    "defaultLanguageId": "en",
+    "defaultThemeId": "dark",
+    "fullscreenEnabled": true,
+    "showSpinnerOnThemeChange": true
+  },
+  "supportedLanguages": [
+    {
+      "name": "English",
+      "id": "en",
+      "flagUrl": "images/flags/en-us.png"
+    }
+  ],
+  "supportedThemes": [
+    {
+      "id": "dark",
+      "icon": "fa-solid fa-moon",
+      "dark": true,
+      "locales": {
+        "en": {
+          "name": "Dark Mode"
+        }
+      }
+    },
+    {
+      "id": "light",
+      "icon": "fa-solid fa-sun",
+      "dark": false,
+      "locales": {
+        "en": {
+          "name": "Light Mode"
+        }
+      }
+    }
+  ],
+  "consoleMessageForDevelopers": {
+    "title": "🖥️ Hey there, fellow developer!",
+    "items": [
+      {
+        "description": "This is an open-source template based on the React framework.",
+        "list": [],
+        "listStyle": "none"
+      },
+      {
+        "description": "Other frameworks and plugins used in the project include:",
+        "list": [
+          "Bootstrap 5: https://getbootstrap.com/",
+          "Smooth Scrollbar: https://tinyurl.com/4yhm4n4a",
+          "Swiper: https://swiperjs.com/",
+          "EmailJS: https://www.emailjs.com/",
+          "Font Awesome: https://fontawesome.com/",
+          "PrimeIcons: https://primefaces.org/"
+        ],
+        "listStyle": "bulleted"
+      },
+      {
+        "description": "This portfolio belongs to:",
+        "list": [
+          "GitHub: https://github.com/bholey-beep",
+          "LinkedIn: https://www.linkedin.com/in/bhola-p-sah",
+          "Email: shahbholapd@gmail.com"
+        ],
+        "listStyle": "bulleted"
+      },
+      {
+        "description": "Developer Info:",
+        "list": [
+          "GitHub: ",
+          "Website: "
+        ],
+        "listStyle": "bulleted"
+      }
+    ]
+  },
+  "imagesToCache": [
+    "images/pictures/profile-picture-dark.jpg",
+    "images/pictures/profile-picture-light.jpg"
+  ]
+}

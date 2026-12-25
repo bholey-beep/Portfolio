@@ -1,0 +1,20 @@
+{
+  "name": "Bhola Prasad Sah",
+  "profilePictureUrl": "",
+  "resumePdfUrl": "",
+  "statusCircleVisible": false,
+  "statusCircleVariant": "available",
+  "statusCircleHoverMessage": "status_message_available_for_freelance",
+  "locales": {
+    "en": {
+      "localized_name": "Bhola Prasad Sah",
+      "localized_name_stylized": "[[Bhola Prasad {{Sah}}]]",
+      "roles": [
+        "Software Developer",
+        "Backend Developer",
+        "DevOps Enthusiast",
+        "Agentic AI Developer"
+      ]
+    }
+  }
+}

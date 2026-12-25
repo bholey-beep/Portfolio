@@ -1,0 +1,1023 @@
+{
+  "title": {
+    "locales": {
+      "en": {
+        "title_short": "Skills",
+        "title_short_nav": "Skills",
+        "title_long_prefix": "Explore",
+        "title_long": "My {{Skill Set}}"
+      }
+    }
+  },
+  "articles": [
+    {
+      "id": 1,
+      "component": "ArticleCards",
+      "locales": {},
+      "settings": {
+        "order_items_by": "id",
+        "order_items_sort": "asc"
+      },
+      "items": [
+        {
+          "id": 1,
+          "img": "",
+          "faIcon": "fa-solid fa-code",
+          "faIconColors": {
+            "bg": "",
+            "fill": ""
+          },
+          "date": {
+            "year": null,
+            "month": null
+          },
+          "link": {
+            "href": "",
+            "tooltipString": ""
+          },
+          "locales": {
+            "en": {
+              "title": "{{Software}} Engineering",
+              "text": "Applying software engineering principles to build structured, maintainable applications, with an understanding of HLD, LLD, API design, database design, authentication, and distributed systems fundamentals."
+            }
+          }
+        },
+        {
+          "id": 2,
+          "img": "",
+          "faIcon": "fa-solid fa-server",
+          "faIconColors": {
+            "bg": "",
+            "fill": ""
+          },
+          "date": {
+            "year": null,
+            "month": null
+          },
+          "link": {
+            "href": "",
+            "tooltipString": ""
+          },
+          "locales": {
+            "en": {
+              "title": "{{Backend}} Development",
+              "text": "Building backend services and REST APIs using Node.js and Express.js, with experience in authentication, database architecture, and full-stack application development."
+            }
+          }
+        },
+        {
+          "id": 3,
+          "img": "",
+          "faIcon": "fa-solid fa-cloud",
+          "faIconColors": {
+            "bg": "",
+            "fill": ""
+          },
+          "date": {
+            "year": null,
+            "month": null
+          },
+          "link": {
+            "href": "",
+            "tooltipString": ""
+          },
+          "locales": {
+            "en": {
+              "title": "{{DevOps}} & Cloud",
+              "text": "Working with containerization, orchestration, CI/CD pipelines, Linux environments, and cloud infrastructure using Docker, Kubernetes, Jenkins, GitHub Actions, and AWS."
+            }
+          }
+        },
+        {
+          "id": 4,
+          "img": "",
+          "faIcon": "fa-solid fa-brain",
+          "faIconColors": {
+            "bg": "",
+            "fill": ""
+          },
+          "date": {
+            "year": null,
+            "month": null
+          },
+          "link": {
+            "href": "",
+            "tooltipString": ""
+          },
+          "locales": {
+            "en": {
+              "title": "{{Agentic AI}} & Automation",
+              "text": "Exploring LLM integration and AI-powered automation using Gemma, Ollama, and Python-based data and machine learning tools."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "component": "ArticleSkills",
+      "locales": {
+        "en": {
+          "title": "Programming Languages"
+        }
+      },
+      "settings": {
+        "max_items_per_row": 3,
+        "max_rows_collapse_threshold": 6,
+        "order_items_by": "id",
+        "order_items_sort": "asc",
+        "round_icons": false
+      },
+      "items": [
+        {
+          "id": 1,
+          "img": "",
+          "faIcon": "fa-solid fa-code",
+          "faIconColors": {
+            "bg": "",
+            "fill": "#00599C"
+          },
+          "date": {
+            "year": null,
+            "month": null
+          },
+          "percentage": null,
+          "locales": {
+            "en": {
+              "title": "C++",
+              "text": "Programming and problem-solving.",
+              "level": ""
+            }
+          }
+        },
+        {
+          "id": 2,
+          "img": "",
+          "faIcon": "fa-brands fa-python",
+          "faIconColors": {
+            "bg": "",
+            "fill": "#3776AB"
+          },
+          "date": {
+            "year": null,
+            "month": null
+          },
+          "percentage": null,
+          "locales": {
+            "en": {
+              "title": "Python",
+              "text": "Used for data analysis, machine learning, and AI integration.",
+              "level": ""
+            }
+          }
+        },
+        {
+          "id": 3,
+          "img": "",
+          "faIcon": "fa-brands fa-js",
+          "faIconColors": {
+            "bg": "",
+            "fill": "#F7DF1E"
+          },
+          "date": {
+            "year": null,
+            "month": null
+          },
+          "percentage": null,
+          "locales": {
+            "en": {
+              "title": "JavaScript",
+              "text": "Used for frontend and backend application development.",
+              "level": ""
+            }
+          }
+        },
+        {
+          "id": 4,
+          "img": "",
+          "faIcon": "fa-solid fa-code",
+          "faIconColors": {
+            "bg": "",
+            "fill": "#3178C6"
+          },
+          "date": {
+            "year": null,
+            "month": null
+          },
+          "percentage": null,
+          "locales": {
+            "en": {
+              "title": "TypeScript",
+              "text": "Used for structured and type-safe application development.",
+              "level": ""
+            }
+          }
+        },
+        {
+          "id": 5,
+          "img": "",
+          "faIcon": "fa-solid fa-database",
+          "faIconColors": {
+            "bg": "",
+            "fill": "#4479A1"
+          },
+          "date": {
+            "year": null,
+            "month": null
+          },
+          "percentage": null,
+          "locales": {
+            "en": {
+              "title": "SQL",
+              "text": "Working with relational databases and SQL queries.",
+              "level": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "component": "ArticleSkills",
+      "locales": {
+        "en": {
+          "title": "Backend & Frameworks"
+        }
+      },
+      "settings": {
+        "max_items_per_row": 3,
+        "max_rows_collapse_threshold": 6,
+        "order_items_by": "id",
+        "order_items_sort": "asc",
+        "round_icons": false
+      },
+      "items": [
+        {
+          "id": 1,
+          "img": "",
+          "faIcon": "fa-brands fa-node-js",
+          "faIconColors": {
+            "bg": "",
+            "fill": "#339933"
+          },
+          "date": {
+            "year": null,
+            "month": null
+          },
+          "percentage": null,
+          "locales": {
+            "en": {
+              "title": "Node.js",
+              "text": "Backend JavaScript runtime for building server-side applications.",
+              "level": ""
+            }
+          }
+        },
+        {
+          "id": 2,
+          "img": "",
+          "faIcon": "fa-solid fa-server",
+          "faIconColors": {
+            "bg": "",
+            "fill": "#777777"
+          },
+          "date": {
+            "year": null,
+            "month": null
+          },
+          "percentage": null,
+          "locales": {
+            "en": {
+              "title": "Express.js",
+              "text": "Backend framework for REST APIs and server-side applications.",
+              "level": ""
+            }
+          }
+        },
+        {
+          "id": 3,
+          "img": "",
+          "faIcon": "fa-brands fa-react",
+          "faIconColors": {
+            "bg": "",
+            "fill": "#61DAFB"
+          },
+          "date": {
+            "year": null,
+            "month": null
+          },
+          "percentage": null,
+          "locales": {
+            "en": {
+              "title": "React.js",
+              "text": "Building component-based and interactive user interfaces.",
+              "level": ""
+            }
+          }
+        },
+        {
+          "id": 4,
+          "img": "",
+          "faIcon": "fa-solid fa-layer-group",
+          "faIconColors": {
+            "bg": "",
+            "fill": "#000000"
+          },
+          "date": {
+            "year": null,
+            "month": null
+          },
+          "percentage": null,
+          "locales": {
+            "en": {
+              "title": "Next.js",
+              "text": "Developing modern web applications using the React framework.",
+              "level": ""
+            }
+          }
+        },
+        {
+          "id": 5,
+          "img": "",
+          "faIcon": "fa-solid fa-sliders",
+          "faIconColors": {
+            "bg": "",
+            "fill": "#764ABC"
+          },
+          "date": {
+            "year": null,
+            "month": null
+          },
+          "percentage": null,
+          "locales": {
+            "en": {
+              "title": "Redux",
+              "text": "Managing application state in frontend applications.",
+              "level": ""
+            }
+          }
+        },
+        {
+          "id": 6,
+          "img": "",
+          "faIcon": "fa-solid fa-plug",
+          "faIconColors": {
+            "bg": "",
+            "fill": "#777777"
+          },
+          "date": {
+            "year": null,
+            "month": null
+          },
+          "percentage": null,
+          "locales": {
+            "en": {
+              "title": "REST APIs",
+              "text": "API design, implementation, and backend service integration.",
+              "level": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "component": "ArticleSkills",
+      "locales": {
+        "en": {
+          "title": "DevOps & Cloud"
+        }
+      },
+      "settings": {
+        "max_items_per_row": 3,
+        "max_rows_collapse_threshold": 6,
+        "order_items_by": "id",
+        "order_items_sort": "asc",
+        "round_icons": false
+      },
+      "items": [
+        {
+          "id": 1,
+          "img": "",
+          "faIcon": "fa-brands fa-docker",
+          "faIconColors": {
+            "bg": "",
+            "fill": "#2496ED"
+          },
+          "date": {
+            "year": null,
+            "month": null
+          },
+          "percentage": null,
+          "locales": {
+            "en": {
+              "title": "Docker",
+              "text": "Containerization and application deployment.",
+              "level": ""
+            }
+          }
+        },
+        {
+          "id": 2,
+          "img": "",
+          "faIcon": "fa-solid fa-dharmachakra",
+          "faIconColors": {
+            "bg": "",
+            "fill": "#326CE5"
+          },
+          "date": {
+            "year": null,
+            "month": null
+          },
+          "percentage": null,
+          "locales": {
+            "en": {
+              "title": "Kubernetes",
+              "text": "Container orchestration and workload management.",
+              "level": ""
+            }
+          }
+        },
+        {
+          "id": 3,
+          "img": "",
+          "faIcon": "fa-solid fa-gears",
+          "faIconColors": {
+            "bg": "",
+            "fill": "#D33833"
+          },
+          "date": {
+            "year": null,
+            "month": null
+          },
+          "percentage": null,
+          "locales": {
+            "en": {
+              "title": "Jenkins",
+              "text": "Automation and CI/CD pipeline practices.",
+              "level": ""
+            }
+          }
+        },
+        {
+          "id": 4,
+          "img": "",
+          "faIcon": "fa-brands fa-github",
+          "faIconColors": {
+            "bg": "",
+            "fill": "#181717"
+          },
+          "date": {
+            "year": null,
+            "month": null
+          },
+          "percentage": null,
+          "locales": {
+            "en": {
+              "title": "GitHub Actions",
+              "text": "Automating software workflows and CI/CD pipelines.",
+              "level": ""
+            }
+          }
+        },
+        {
+          "id": 5,
+          "img": "",
+          "faIcon": "fa-brands fa-aws",
+          "faIconColors": {
+            "bg": "",
+            "fill": "#FF9900"
+          },
+          "date": {
+            "year": null,
+            "month": null
+          },
+          "percentage": null,
+          "locales": {
+            "en": {
+              "title": "AWS",
+              "text": "Cloud services and application deployment.",
+              "level": ""
+            }
+          }
+        },
+        {
+          "id": 6,
+          "img": "",
+          "faIcon": "fa-brands fa-linux",
+          "faIconColors": {
+            "bg": "",
+            "fill": "#FCC624"
+          },
+          "date": {
+            "year": null,
+            "month": null
+          },
+          "percentage": null,
+          "locales": {
+            "en": {
+              "title": "Linux",
+              "text": "Linux environments and command-line workflows.",
+              "level": ""
+            }
+          }
+        },
+        {
+          "id": 7,
+          "img": "",
+          "faIcon": "fa-solid fa-network-wired",
+          "faIconColors": {
+            "bg": "",
+            "fill": "#009639"
+          },
+          "date": {
+            "year": null,
+            "month": null
+          },
+          "percentage": null,
+          "locales": {
+            "en": {
+              "title": "Nginx",
+              "text": "Web server and reverse proxy fundamentals.",
+              "level": ""
+            }
+          }
+        },
+        {
+          "id": 8,
+          "img": "",
+          "faIcon": "fa-solid fa-arrows-rotate",
+          "faIconColors": {
+            "bg": "",
+            "fill": "#777777"
+          },
+          "date": {
+            "year": null,
+            "month": null
+          },
+          "percentage": null,
+          "locales": {
+            "en": {
+              "title": "CI/CD",
+              "text": "Continuous integration and continuous delivery workflows.",
+              "level": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "component": "ArticleSkills",
+      "locales": {
+        "en": {
+          "title": "AI / ML & Data"
+        }
+      },
+      "settings": {
+        "max_items_per_row": 3,
+        "max_rows_collapse_threshold": 6,
+        "order_items_by": "id",
+        "order_items_sort": "asc",
+        "round_icons": false
+      },
+      "items": [
+        {
+          "id": 1,
+          "img": "",
+          "faIcon": "fa-solid fa-table",
+          "faIconColors": {
+            "bg": "",
+            "fill": "#150458"
+          },
+          "date": {
+            "year": null,
+            "month": null
+          },
+          "percentage": null,
+          "locales": {
+            "en": {
+              "title": "Pandas",
+              "text": "Python library for data manipulation and analysis.",
+              "level": ""
+            }
+          }
+        },
+        {
+          "id": 2,
+          "img": "",
+          "faIcon": "fa-solid fa-calculator",
+          "faIconColors": {
+            "bg": "",
+            "fill": "#013243"
+          },
+          "date": {
+            "year": null,
+            "month": null
+          },
+          "percentage": null,
+          "locales": {
+            "en": {
+              "title": "NumPy",
+              "text": "Numerical computing and array-based operations in Python.",
+              "level": ""
+            }
+          }
+        },
+        {
+          "id": 3,
+          "img": "",
+          "faIcon": "fa-solid fa-book",
+          "faIconColors": {
+            "bg": "",
+            "fill": "#F37626"
+          },
+          "date": {
+            "year": null,
+            "month": null
+          },
+          "percentage": null,
+          "locales": {
+            "en": {
+              "title": "Jupyter",
+              "text": "Interactive notebooks for Python development and experimentation.",
+              "level": ""
+            }
+          }
+        },
+        {
+          "id": 4,
+          "img": "",
+          "faIcon": "fa-solid fa-brain",
+          "faIconColors": {
+            "bg": "",
+            "fill": "#4285F4"
+          },
+          "date": {
+            "year": null,
+            "month": null
+          },
+          "percentage": null,
+          "locales": {
+            "en": {
+              "title": "Gemma",
+              "text": "Working with Gemma models for LLM-powered applications.",
+              "level": ""
+            }
+          }
+        },
+        {
+          "id": 5,
+          "img": "",
+          "faIcon": "fa-solid fa-robot",
+          "faIconColors": {
+            "bg": "",
+            "fill": "#777777"
+          },
+          "date": {
+            "year": null,
+            "month": null
+          },
+          "percentage": null,
+          "locales": {
+            "en": {
+              "title": "Ollama",
+              "text": "Working with locally hosted large language models.",
+              "level": ""
+            }
+          }
+        },
+        {
+          "id": 6,
+          "img": "",
+          "faIcon": "fa-solid fa-wand-magic-sparkles",
+          "faIconColors": {
+            "bg": "",
+            "fill": "#777777"
+          },
+          "date": {
+            "year": null,
+            "month": null
+          },
+          "percentage": null,
+          "locales": {
+            "en": {
+              "title": "LLM Integration",
+              "text": "Integrating large language models into software applications.",
+              "level": ""
+            }
+          }
+        },
+        {
+          "id": 7,
+          "img": "",
+          "faIcon": "fa-solid fa-gears",
+          "faIconColors": {
+            "bg": "",
+            "fill": "#777777"
+          },
+          "date": {
+            "year": null,
+            "month": null
+          },
+          "percentage": null,
+          "locales": {
+            "en": {
+              "title": "AI Automation",
+              "text": "Exploring AI-powered workflows and intelligent automation.",
+              "level": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "component": "ArticleSkills",
+      "locales": {
+        "en": {
+          "title": "Databases & Tools"
+        }
+      },
+      "settings": {
+        "max_items_per_row": 3,
+        "max_rows_collapse_threshold": 6,
+        "order_items_by": "id",
+        "order_items_sort": "asc",
+        "round_icons": false
+      },
+      "items": [
+        {
+          "id": 1,
+          "img": "",
+          "faIcon": "fa-solid fa-leaf",
+          "faIconColors": {
+            "bg": "",
+            "fill": "#47A248"
+          },
+          "date": {
+            "year": null,
+            "month": null
+          },
+          "percentage": null,
+          "locales": {
+            "en": {
+              "title": "MongoDB",
+              "text": "NoSQL database for application data storage.",
+              "level": ""
+            }
+          }
+        },
+        {
+          "id": 2,
+          "img": "",
+          "faIcon": "fa-solid fa-database",
+          "faIconColors": {
+            "bg": "",
+            "fill": "#336791"
+          },
+          "date": {
+            "year": null,
+            "month": null
+          },
+          "percentage": null,
+          "locales": {
+            "en": {
+              "title": "PostgreSQL",
+              "text": "Relational database design and SQL-based data management.",
+              "level": ""
+            }
+          }
+        },
+        {
+          "id": 3,
+          "img": "",
+          "faIcon": "fa-solid fa-database",
+          "faIconColors": {
+            "bg": "",
+            "fill": "#4479A1"
+          },
+          "date": {
+            "year": null,
+            "month": null
+          },
+          "percentage": null,
+          "locales": {
+            "en": {
+              "title": "MySQL",
+              "text": "Relational database management and SQL queries.",
+              "level": ""
+            }
+          }
+        },
+        {
+          "id": 4,
+          "img": "",
+          "faIcon": "fa-brands fa-git-alt",
+          "faIconColors": {
+            "bg": "",
+            "fill": "#F05032"
+          },
+          "date": {
+            "year": null,
+            "month": null
+          },
+          "percentage": null,
+          "locales": {
+            "en": {
+              "title": "Git",
+              "text": "Version control and collaborative development workflows.",
+              "level": ""
+            }
+          }
+        },
+        {
+          "id": 5,
+          "img": "",
+          "faIcon": "fa-brands fa-github",
+          "faIconColors": {
+            "bg": "",
+            "fill": "#181717"
+          },
+          "date": {
+            "year": null,
+            "month": null
+          },
+          "percentage": null,
+          "locales": {
+            "en": {
+              "title": "GitHub",
+              "text": "Source code management and collaboration.",
+              "level": ""
+            }
+          }
+        },
+        {
+          "id": 6,
+          "img": "",
+          "faIcon": "fa-solid fa-paper-plane",
+          "faIconColors": {
+            "bg": "",
+            "fill": "#FF6C37"
+          },
+          "date": {
+            "year": null,
+            "month": null
+          },
+          "percentage": null,
+          "locales": {
+            "en": {
+              "title": "Postman",
+              "text": "Testing and debugging APIs.",
+              "level": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "component": "ArticleSkills",
+      "locales": {
+        "en": {
+          "title": "Software Engineering"
+        }
+      },
+      "settings": {
+        "max_items_per_row": 3,
+        "max_rows_collapse_threshold": 6,
+        "order_items_by": "id",
+        "order_items_sort": "asc",
+        "round_icons": false
+      },
+      "items": [
+        {
+          "id": 1,
+          "img": "",
+          "faIcon": "fa-solid fa-sitemap",
+          "faIconColors": {
+            "bg": "",
+            "fill": "#777777"
+          },
+          "date": {
+            "year": null,
+            "month": null
+          },
+          "percentage": null,
+          "locales": {
+            "en": {
+              "title": "HLD",
+              "text": "High-Level Design and system architecture fundamentals.",
+              "level": ""
+            }
+          }
+        },
+        {
+          "id": 2,
+          "img": "",
+          "faIcon": "fa-solid fa-diagram-project",
+          "faIconColors": {
+            "bg": "",
+            "fill": "#777777"
+          },
+          "date": {
+            "year": null,
+            "month": null
+          },
+          "percentage": null,
+          "locales": {
+            "en": {
+              "title": "LLD",
+              "text": "Low-Level Design and application component design fundamentals.",
+              "level": ""
+            }
+          }
+        },
+        {
+          "id": 3,
+          "img": "",
+          "faIcon": "fa-solid fa-plug",
+          "faIconColors": {
+            "bg": "",
+            "fill": "#777777"
+          },
+          "date": {
+            "year": null,
+            "month": null
+          },
+          "percentage": null,
+          "locales": {
+            "en": {
+              "title": "API Design",
+              "text": "Designing structured APIs and service interfaces.",
+              "level": ""
+            }
+          }
+        },
+        {
+          "id": 4,
+          "img": "",
+          "faIcon": "fa-solid fa-database",
+          "faIconColors": {
+            "bg": "",
+            "fill": "#777777"
+          },
+          "date": {
+            "year": null,
+            "month": null
+          },
+          "percentage": null,
+          "locales": {
+            "en": {
+              "title": "Database Design",
+              "text": "Database modeling, schema design, and data organization.",
+              "level": ""
+            }
+          }
+        },
+        {
+          "id": 5,
+          "img": "",
+          "faIcon": "fa-solid fa-shield-halved",
+          "faIconColors": {
+            "bg": "",
+            "fill": "#777777"
+          },
+          "date": {
+            "year": null,
+            "month": null
+          },
+          "percentage": null,
+          "locales": {
+            "en": {
+              "title": "Authentication",
+              "text": "Authentication concepts and secure application access.",
+              "level": ""
+            }
+          }
+        },
+        {
+          "id": 6,
+          "img": "",
+          "faIcon": "fa-solid fa-network-wired",
+          "faIconColors": {
+            "bg": "",
+            "fill": "#777777"
+          },
+          "date": {
+            "year": null,
+            "month": null
+          },
+          "percentage": null,
+          "locales": {
+            "en": {
+              "title": "Distributed Systems",
+              "text": "Fundamentals of distributed system architecture and design.",
+              "level": ""
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

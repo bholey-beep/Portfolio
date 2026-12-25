@@ -1,0 +1,186 @@
+{
+  "title": {
+    "locales": {
+      "en": {
+        "title_short": "Welcome!",
+        "title_short_nav": "About Me",
+        "title_long_prefix": "Hello...",
+        "title_long": "I'm {{Bhola Prasad Sah!}}"
+      }
+    }
+  },
+  "articles": [
+    {
+      "id": 1,
+      "component": "ArticleInlineList",
+      "locales": {},
+      "settings": {
+        "order_items_by": "id",
+        "order_items_sort": "asc",
+        "display_as_list_if_width_is_lower_than": 380
+      },
+      "items": [
+        {
+          "id": 1,
+          "label": "NIT Hamirpur, India",
+          "link": {
+            "href": "",
+            "tooltipString": ""
+          },
+          "faIcon": "pi pi-map-marker"
+        },
+        {
+          "id": 2,
+          "label": "shahbholapd@gmail.com",
+          "link": {
+            "href": "mailto:shahbholapd@gmail.com",
+            "tooltipString": "email_me"
+          },
+          "faIcon": "fa-regular fa-envelope"
+        },
+        {
+          "id": 3,
+          "label": "GitHub",
+          "link": {
+            "href": "https://github.com/bholey-beep",
+            "tooltipString": "see_on_github"
+          },
+          "faIcon": "fa-brands fa-github"
+        },
+        {
+          "id": 4,
+          "label": "LinkedIn",
+          "link": {
+            "href": "https://www.linkedin.com/in/bhola-p-sah",
+            "tooltipString": "open_website"
+          },
+          "faIcon": "fa-brands fa-linkedin"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "component": "ArticleText",
+      "locales": {
+        "en": {
+          "title": "{{A little bit}} about me..."
+        }
+      },
+      "settings": {
+        "order_items_by": "id",
+        "order_items_sort": "asc"
+      },
+      "items": [
+        {
+          "id": 1,
+          "img": "images/pictures/about-texts-image-1.png",
+          "faIcon": "",
+          "faIconColors": {
+            "bg": "",
+            "fill": ""
+          },
+          "locales": {
+            "en": {
+              "text": "<p>I'm a third-year <b>B.Tech Computer Science and Engineering</b> student at the <b>National Institute of Technology Hamirpur</b>, focused on {{Software Development}}, {{Backend Engineering}}, {{DevOps}}, and {{Agentic AI}}.</p><p>I build full-stack applications and backend systems using technologies such as C++, Python, JavaScript, TypeScript, React, Node.js, Express, PostgreSQL, and MongoDB. I also work with Docker, Kubernetes, CI/CD tools, and AWS.</p><p>I enjoy turning ideas into working products, learning system design through practical projects, and building reliable software that solves real problems.</p>"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "component": "ArticleInfoList",
+      "settings": {
+        "order_items_by": "id",
+        "order_items_sort": "asc"
+      },
+      "locales": {
+        "en": {
+          "title": "Areas of {{Interest}}"
+        }
+      },
+      "items": [
+        {
+          "id": 1,
+          "faIcon": "fa-solid fa-code",
+          "faIconColors": {
+            "bg": "",
+            "fill": ""
+          },
+          "label": null,
+          "link": {
+            "href": null,
+            "tooltipString": null
+          },
+          "copyToClipboardButton": false,
+          "locales": {
+            "en": {
+              "title": "{{Software Engineering}}",
+              "text": "Designing and building maintainable full-stack applications and backend services."
+            }
+          }
+        },
+        {
+          "id": 2,
+          "faIcon": "fa-solid fa-diagram-project",
+          "faIconColors": {
+            "bg": "",
+            "fill": ""
+          },
+          "label": null,
+          "link": {
+            "href": null,
+            "tooltipString": null
+          },
+          "copyToClipboardButton": false,
+          "locales": {
+            "en": {
+              "title": "{{System Design}}",
+              "text": "Learning HLD, LLD, API design, database design, and scalable application architecture through projects."
+            }
+          }
+        },
+        {
+          "id": 3,
+          "faIcon": "fa-solid fa-cloud",
+          "faIconColors": {
+            "bg": "",
+            "fill": ""
+          },
+          "label": null,
+          "link": {
+            "href": null,
+            "tooltipString": null
+          },
+          "copyToClipboardButton": false,
+          "locales": {
+            "en": {
+              "title": "{{DevOps & Cloud}}",
+              "text": "Working with Docker, Kubernetes, CI/CD pipelines, Linux, and AWS."
+            }
+          }
+        },
+        {
+          "id": 4,
+          "faIcon": "fa-solid fa-brain",
+          "faIconColors": {
+            "bg": "",
+            "fill": ""
+          },
+          "label": null,
+          "link": {
+            "href": null,
+            "tooltipString": null
+          },
+          "copyToClipboardButton": false,
+          "locales": {
+            "en": {
+              "title": "{{Agentic AI}}",
+              "text": "Exploring LLM integration, AI-powered automation, and practical intelligent applications."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

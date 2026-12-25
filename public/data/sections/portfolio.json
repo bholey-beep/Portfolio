@@ -1,0 +1,259 @@
+{
+  "title": {
+    "locales": {
+      "en": {
+        "title_short": "Portfolio",
+        "title_short_nav": "Portfolio",
+        "title_long_prefix": "Take a look at",
+        "title_long": "My {{Portfolio}}"
+      }
+    }
+  },
+  "articles": [
+    {
+      "id": 1,
+      "component": "ArticlePortfolio",
+      "locales": {
+        "en": {
+          "category_all": "All",
+          "category_apps": "Apps",
+          "category_web": "Web",
+          "category_utilities": "Utilities"
+        }
+      },
+      "settings": {
+        "categorize_by": [
+          "category_apps",
+          "category_web",
+          "category_utilities"
+        ],
+        "order_items_by": "id",
+        "order_items_sort": "asc"
+      },
+      "items": [
+        {
+          "id": 1,
+          "categoryId": "category_web",
+          "img": "",
+          "faIcon": "fa-solid fa-building-columns",
+          "faIconColors": {
+            "bg": "#2563EB",
+            "fill": "#FFFFFF"
+          },
+          "preview": {
+            "links": [
+              {
+                "href": "https://nith.ac.in",
+                "tooltipString": "open_website",
+                "faIcon": "fa-solid fa-globe"
+              },
+              {
+                "href": "https://github.com/bholey-beep/nithp-main-admin-client",
+                "tooltipString": "see_on_github",
+                "faIcon": "fa-brands fa-github"
+              }
+            ],
+            "screenshots": [],
+            "screenshotsAspectRatio": "16:9",
+            "youtubeVideo": ""
+          },
+          "locales": {
+            "en": {
+              "title": "NIT Hamirpur Official Website",
+              "text": "Developed and maintained the official institutional website of <b>NIT Hamirpur</b>. Built a full-stack platform with administrative features, admission-related content, and placement information using the <b>PERN stack</b>. Focused on REST API development, authentication, database architecture, and deployment.",
+              "tags": [
+                "React",
+                "Node.js",
+                "Express.js",
+                "PostgreSQL",
+                "REST API",
+                "JWT",
+                "Full Stack"
+              ]
+            }
+          }
+        },
+        {
+          "id": 2,
+          "categoryId": "category_web",
+          "img": "",
+          "faIcon": "fa-solid fa-hotel",
+          "faIconColors": {
+            "bg": "#0F766E",
+            "fill": "#FFFFFF"
+          },
+          "preview": {
+            "links": [
+              {
+                "href": "https://himadri.nith.org.in",
+                "tooltipString": "open_website",
+                "faIcon": "fa-solid fa-globe"
+              },
+              {
+                "href": "https://github.com/bholey-beep/HimadriAllinOnePlatform",
+                "tooltipString": "see_on_github",
+                "faIcon": "fa-brands fa-github"
+              }
+            ],
+            "screenshots": [],
+            "screenshotsAspectRatio": "16:9",
+            "youtubeVideo": ""
+          },
+          "locales": {
+            "en": {
+              "title": "Himadri All-in-One Platform",
+              "text": "A hostel management platform designed for <b>500+ hostel residents</b> at NIT Hamirpur. Built with the MERN stack to bring hostel-related services into one place, including notices, complaints, and outpass workflows. Implemented authentication and backend APIs to support student services.",
+              "tags": [
+                "MongoDB",
+                "Express.js",
+                "React",
+                "Node.js",
+                "JWT",
+                "REST API",
+                "Full Stack"
+              ]
+            }
+          }
+        },
+        {
+          "id": 3,
+          "categoryId": "category_web",
+          "img": "",
+          "faIcon": "fa-solid fa-hand-holding-heart",
+          "faIconColors": {
+            "bg": "#16A34A",
+            "fill": "#FFFFFF"
+          },
+          "preview": {
+            "links": [
+              {
+                "href": "https://blanket-run-q2vty4.amplify.app/",
+                "tooltipString": "open_website",
+                "faIcon": "fa-solid fa-globe"
+              },
+              {
+                "href": "https://github.com/bholey-beep/Blanket-Run",
+                "tooltipString": "see_on_github",
+                "faIcon": "fa-brands fa-github"
+              }
+            ],
+            "screenshots": [],
+            "screenshotsAspectRatio": "16:9",
+            "youtubeVideo": ""
+          },
+          "locales": {
+            "en": {
+              "title": "Blanket Run",
+              "text": "A universal donation platform connecting donors, recipients, NGOs, and volunteers to coordinate the exchange of essential items. Developed with a serverless backend using <b>AWS Lambda</b> and <b>DynamoDB</b>, with the frontend deployed through <b>AWS Amplify</b>. Includes donation listings and reservation workflows.",
+              "tags": [
+                "AWS",
+                "Lambda",
+                "DynamoDB",
+                "Amplify",
+                "Serverless",
+                "Node.js",
+                "React"
+              ]
+            }
+          }
+        },
+        {
+          "id": 4,
+          "categoryId": "category_web",
+          "img": "",
+          "faIcon": "fa-solid fa-utensils",
+          "faIconColors": {
+            "bg": "#EA580C",
+            "fill": "#FFFFFF"
+          },
+          "preview": {
+            "links": [
+              {
+                "href": "https://github.com/bholey-beep/Foodvaani",
+                "tooltipString": "see_on_github",
+                "faIcon": "fa-brands fa-github"
+              }
+            ],
+            "screenshots": [],
+            "screenshotsAspectRatio": "16:9",
+            "youtubeVideo": ""
+          },
+          "locales": {
+            "en": {
+              "title": "FoodVaani",
+              "text": "A voice-first food surplus platform designed to connect food donors with people and organizations that can use available food. Focuses on making food donation workflows more accessible through voice-based interaction and a web application.",
+              "tags": [
+                "React",
+                "Node.js",
+                "Express.js",
+                "MongoDB",
+                "Voice Interface",
+                "Food Donation"
+              ]
+            }
+          }
+        },
+        {
+          "id": 5,
+          "categoryId": "category_utilities",
+          "img": "",
+          "faIcon": "fa-solid fa-link",
+          "faIconColors": {
+            "bg": "#7C3AED",
+            "fill": "#FFFFFF"
+          },
+          "preview": {
+            "links": [],
+            "screenshots": [],
+            "screenshotsAspectRatio": "16:9",
+            "youtubeVideo": ""
+          },
+          "locales": {
+            "en": {
+              "title": "TaxChain",
+              "text": "A blockchain-based income tax transparency prototype exploring how citizens could track tax collection and public expenditure. The concept uses transparent transaction records to make government spending more traceable and help citizens understand how public funds are allocated.",
+              "tags": [
+                "Blockchain",
+                "Web3",
+                "Tax Transparency",
+                "Smart Contracts",
+                "Full Stack"
+              ]
+            }
+          }
+        },
+        {
+          "id": 6,
+          "categoryId": "category_apps",
+          "img": "",
+          "faIcon": "fa-solid fa-brain",
+          "faIconColors": {
+            "bg": "#0891B2",
+            "fill": "#FFFFFF"
+          },
+          "preview": {
+            "links": [],
+            "screenshots": [],
+            "screenshotsAspectRatio": "9:16",
+            "youtubeVideo": ""
+          },
+          "locales": {
+            "en": {
+              "title": "Message Summarizer",
+              "text": "An AI-powered notification assistant developed with <b>Flutter</b> and <b>C++</b>. Integrates the <b>Gemma</b> language model for message summarization, <b>ElevenLabs</b> for text-to-speech, and <b>Snowflake</b> for data analytics. Designed to help users understand lengthy notifications more efficiently.",
+              "tags": [
+                "Flutter",
+                "C++",
+                "Gemma",
+                "LLM Integration",
+                "ElevenLabs",
+                "Snowflake",
+                "AI"
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
